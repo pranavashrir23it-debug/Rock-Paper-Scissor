@@ -1,0 +1,10 @@
+Rock Paper Scissors:
+
+i want to do rock paper scissor as project,where it includes 3 hand postures,rock means closing the hand,paper means opening the hands like showing no 5,scissor means showing index and middle finger together.here first ai is player 1 with ai robot placing in player 1 part,my face should be in player 2 place covering half screen for me and the ai robot.the game should be colorful,middle there should be play icon to start the game,after clicking it should follow the count down 5 4 3 2 1,the game is followed up with rock paper scissor game rules,totally 5 rounds,each rounds points should added like animations of stars and coins to won who win,finally who got high score after 5 rounds is the winner giving trophy and colorful theme.from starting till end of game there should be mild bgm.do it with python
+
+
+it is working but make the robot also to use hand so that i can see what it is showing ,rock paper or scissor.in 5 rounds each round completes show what i choose and robot choose and show who won.and before stating game let me enter my name,and its name is robot.each time if i win it should show like ex: Pranava wins,Robot wins,by variating emojies for each,if i won happy emogi popping animations,if robot loose sad emojie.make it so colorful and unique
+
+
+
+it is showing signs wrongly,rock means closing hands.scissor means showing middle and index finger together,paper means showing all the 5 fingers together.here rock vs paper means,paper wins,rock vs scissor means rock wins,paper vs rock means paper wins,paper vs scissor means scissor wins.scissor vs rock means rock wins,scissor vs paper means scissor wins,show image for rock,paper and scissor.what we are choosing.make it live and interesting ex:if i choose scissor and robot choose paper show as scissor is cutting the paper show the winning candidate here scissor wins ie..i win,and another ex:if i choose rock and it shows paper,show as rock is going inside paper,here paper wins ie..robot wins
